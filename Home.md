@@ -14,7 +14,7 @@ Cette page donne une première vue d’ensemble. Les pages suivantes expliquent 
 
 ## Voir la plateforme en action
 
-https://github.com/user-attachments/assets/bbe3127a-23f0-41d3-bb12-e70313491264
+https://github.com/user-attachments/assets/572e3cea-77c2-43d0-84b5-711d868aaabf
 
 ## De l’expertise à l’apprentissage
 
