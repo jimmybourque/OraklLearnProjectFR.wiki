@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="522" viewBox="0 0 1600 870" role="img" aria-labelledby="title desc">
+  <title id="title">Écosystème de modules de livres, d'examens et d'administration OraklLearn</title>
+  <desc id="desc">Une infographie OraklLearn montrant comment le module Livre structure les connaissances, le module Examen les transforme en pratique et le module Administration encadre les utilisateurs, les crédits, le contenu et les événements.</desc>
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#35364F" flood-opacity="0.13"/>
+    </filter>
+    <marker id="arrow-slate" markerWidth="10" markerHeight="10" refX="8.5" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#60647B"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="10" markerHeight="10" refX="8.5" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#4F856F"/>
+    </marker>
+    <style>
+      .title { font: 700 34px 'Segoe UI', Arial, sans-serif; fill: #35364F; }
+      .subtitle { font: 17px 'Segoe UI', Arial, sans-serif; fill: #60647B; }
+      .eyebrow { font: 700 13px 'Segoe UI', Arial, sans-serif; letter-spacing: 1.8px; }
+      .card-title { font: 700 27px 'Segoe UI', Arial, sans-serif; fill: #35364F; }
+      .card-subtitle { font: 600 17px 'Segoe UI', Arial, sans-serif; fill: #60647B; }
+      .copy { font: 16px 'Segoe UI', Arial, sans-serif; fill: #454A60; }
+      .copy-small { font: 15px 'Segoe UI', Arial, sans-serif; fill: #60647B; }
+      .label { font: 700 14px 'Segoe UI', Arial, sans-serif; fill: #454A60; }
+      .outcome { font: 700 15px 'Segoe UI', Arial, sans-serif; }
+      .admin-heading { font: 700 18px 'Segoe UI', Arial, sans-serif; fill: #35364F; }
+      .admin-copy { font: 15px 'Segoe UI', Arial, sans-serif; fill: #60647B; }
+      .card { fill: #ffffff; stroke: #C7CDC9; stroke-width: 2; filter: url(#shadow); }
+      .book { fill: #E7F0EA; stroke: #0C4F3B; }
+      .exam { fill: #FBF4E7; stroke: #CDA85F; }
+      .admin { fill: #EBEBF2; stroke: #555875; }
+      .outcome-book { fill: #EFF5F0; stroke: #0C4F3B; }
+      .outcome-exam { fill: #FCF6EB; stroke: #CDA85F; }
+      .flow { fill: none; stroke: #60647B; stroke-width: 3; marker-end: url(#arrow-slate); }
+      .admin-flow { fill: none; stroke: #4F856F; stroke-width: 3; marker-end: url(#arrow-green); }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1060" fill="#F8F7F1"/>
+  <rect x="0" y="0" width="1600" height="138" fill="#ffffff"/>
+  <path d="M0 137 H1600" stroke="#D9DED9" stroke-width="2"/>
+  <text x="800" y="60" text-anchor="middle" class="title">OraklLearn — un écosystème d'apprentissage connecté</text>
+  <text x="800" y="92" text-anchor="middle" class="subtitle">Le livre et l’examen forment une boucle d’apprentissage ; l’administration garde l’ensemble maîtrisé, sécurisé et facile à gérer.</text>
+
+  <!-- Flows are placed behind the module cards. -->
+  <path d="M670 358 H930" class="flow"/>
+  <path d="M930 425 H670" class="flow"/>
+  <rect x="704" y="323" width="192" height="25" rx="12.5" fill="#ffffff" stroke="#D9DED9"/>
+  <text x="800" y="341" text-anchor="middle" class="label">contenu source approuvé</text>
+  <rect x="680" y="430" width="240" height="47" rx="16" fill="#ffffff" stroke="#D9DED9"/>
+  <text x="800" y="450" text-anchor="middle" class="label">Les résultats de pratique orientent la révision</text>
+  <text x="800" y="468" text-anchor="middle" class="label">IA et révision humaine</text>
+  <path d="M585 525 C520 500 445 480 390 460" class="admin-flow"/>
+  <path d="M1015 525 C1080 500 1155 480 1210 460" class="admin-flow"/>
+
+  <!-- Book module -->
+  <rect x="105" y="190" width="565" height="270" rx="22" class="card book"/>
+  <rect x="105" y="190" width="565" height="13" rx="6.5" fill="#0C4F3B"/>
+  <circle cx="157" cy="250" r="27" fill="#DCEBE2" stroke="#0C4F3B" stroke-width="2"/>
+  <path d="M145 239 H166 V262 H145 Z M149 243 H162 M149 249 H162 M149 255 H159" fill="none" stroke="#0C4F3B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="199" y="245" class="eyebrow" fill="#0C4F3B">MODULE LIVRE</text>
+  <text x="199" y="277" class="card-title">Générer du contenu</text>
+  <text x="135" y="315" class="card-subtitle">Structurez les connaissances</text>
+  <path d="M135 342 H640" stroke="#C7DCCC" stroke-width="2"/>
+  <rect x="135" y="370" width="505" height="57" rx="12" class="outcome-book"/>
+  <text x="156" y="395" class="outcome" fill="#0C4F3B">RÉSULTAT</text>
+  <text x="156" y="416" class="copy-small">Un livre organisé et enrichi prêt à lire ou à publier.</text>
+
+  <!-- Exam module -->
+  <rect x="930" y="190" width="565" height="270" rx="22" class="card exam"/>
+  <rect x="930" y="190" width="565" height="13" rx="6.5" fill="#CDA85F"/>
+  <circle cx="982" cy="250" r="27" fill="#F0E3CC" stroke="#CDA85F" stroke-width="2"/>
+  <path d="M970 239 H991 V262 H970 Z M975 246 L978 249 L985 242 M975 255 H986" fill="none" stroke="#A27D42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1024" y="245" class="eyebrow" fill="#98743B">MODULE D'EXAMEN</text>
+  <text x="1024" y="277" class="card-title">Transformez le contenu en pratique</text>
+  <text x="960" y="315" class="card-subtitle">Mesurer la compréhension et renforcer les connaissances.</text>
+  <path d="M960 342 H1465" stroke="#EBDCBF" stroke-width="2"/>
+  <rect x="960" y="370" width="505" height="57" rx="12" class="outcome-exam"/>
+  <text x="981" y="395" class="outcome" fill="#98743B">RÉSULTAT</text>
+  <text x="981" y="416" class="copy-small">Une évaluation fiable alignée sur le contenu source.</text>
+
+  <!-- Admin module -->
+  <rect x="315" y="525" width="970" height="245" rx="22" class="card admin"/>
+  <rect x="315" y="525" width="970" height="13" rx="6.5" fill="#555875"/>
+  <circle cx="370" cy="585" r="27" fill="#E7E7EF" stroke="#555875" stroke-width="2"/>
+  <path d="M370 565 L386 571 V582 C386 592 379 599 370 603 C361 599 354 592 354 582 V571 Z M364 584 L368 588 L377 578" fill="none" stroke="#555875" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="412" y="580" class="eyebrow" fill="#555875">MODULE ADMINISTRATION</text>
+  <text x="412" y="612" class="card-title">Contrôlez l'environnement OraklLearn</text>
+  <text x="412" y="636" class="card-subtitle">Gouvernance financière, accès sécurisé et suivi opérationnel</text>
+  <path d="M345 653 H1255" stroke="#D4D5E0" stroke-width="2"/>
+
+  <path d="M635 673 V735 M955 673 V735" stroke="#D4D5E0" stroke-width="2"/>
+  <text x="490" y="687" text-anchor="middle" class="admin-heading">Contrôle financier</text>
+  <text x="490" y="712" text-anchor="middle" class="admin-copy">Crédits, coûts configurés,</text>
+  <text x="490" y="733" text-anchor="middle" class="admin-copy">et limites budgétaires.</text>
+  <text x="795" y="687" text-anchor="middle" class="admin-heading">Sécurité et accès</text>
+  <text x="795" y="712" text-anchor="middle" class="admin-copy">Administration protégée, profils,</text>
+  <text x="795" y="733" text-anchor="middle" class="admin-copy">et règles d'accès.</text>
+  <text x="1105" y="687" text-anchor="middle" class="admin-heading">Événements et assistance</text>
+  <text x="1105" y="712" text-anchor="middle" class="admin-copy">Événements en attente, traçabilité,</text>
+  <text x="1105" y="733" text-anchor="middle" class="admin-copy">et suivi opérationnel.</text>
+  <rect x="505" y="741" width="590" height="22" rx="11" fill="#F1F0F0"/>
+  <text x="800" y="757" text-anchor="middle" class="label" fill="#555875">CONTRÔLE FINANCIER · ACCÈS SÉCURISÉ · OPÉRATIONS TRAÇABLES</text>
+
+  <rect x="400" y="805" width="800" height="38" rx="19" fill="#E3EEE7"/>
+  <text x="800" y="830" text-anchor="middle" class="label" fill="#376E5B">RÉSULTAT — UN ENVIRONNEMENT D’APPRENTISSAGE MAÎTRISÉ, SÉCURISÉ ET FACILE À GÉRER.</text>
+</svg>

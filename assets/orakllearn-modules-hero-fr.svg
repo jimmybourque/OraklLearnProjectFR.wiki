@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="470" viewBox="0 0 1400 470" role="img" aria-labelledby="title desc">
+  <title id="title">Les espaces complémentaires d’OraklLearn</title>
+  <desc id="desc">Illustration des espaces Livre, Examen et Administration de la plateforme OraklLearn.</desc>
+  <defs>
+    <linearGradient id="fond" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EFF5EF"/>
+      <stop offset="0.52" stop-color="#fbfcff"/>
+      <stop offset="1" stop-color="#F4F2EC"/>
+    </linearGradient>
+    <filter id="ombre" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="11" stdDeviation="13" flood-color="#454A60" flood-opacity="0.16"/>
+    </filter>
+    <style>
+      .titre { font: 700 34px 'Segoe UI', Arial, sans-serif; fill: #35364F; }
+      .intro { font: 17px 'Segoe UI', Arial, sans-serif; fill: #60647B; }
+      .sur-titre { font: 700 14px 'Segoe UI', Arial, sans-serif; letter-spacing: 1.5px; }
+      .nom { font: 700 28px 'Segoe UI', Arial, sans-serif; fill: #35364F; }
+      .texte { font: 16px 'Segoe UI', Arial, sans-serif; fill: #60647B; }
+      .pied { font: 700 15px 'Segoe UI', Arial, sans-serif; fill: #454A60; }
+    </style>
+  </defs>
+
+  <rect x="10" y="10" width="1380" height="450" rx="32" fill="url(#fond)"/>
+  <circle cx="80" cy="405" r="128" fill="#DCEBE2" opacity="0.6"/>
+  <circle cx="1320" cy="72" r="142" fill="#EBE8E4" opacity="0.68"/>
+  <text x="700" y="66" text-anchor="middle" class="titre">Trois espaces pour faire vivre vos connaissances</text>
+  <text x="700" y="97" text-anchor="middle" class="intro">Chaque personne retrouve l’espace dont elle a besoin, au bon moment.</text>
+
+  <g filter="url(#ombre)">
+    <rect x="105" y="145" width="350" height="230" rx="24" fill="#ffffff" stroke="#9ed3fb" stroke-width="2"/>
+    <rect x="105" y="145" width="350" height="14" rx="7" fill="#0C4F3B"/>
+    <circle cx="170" cy="220" r="38" fill="#E7F0EA"/>
+    <path d="M151 194 H184 V244 H151 Z M158 204 H177 M158 214 H177 M158 224 H171" fill="none" stroke="#0C4F3B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="226" y="194" class="sur-titre" fill="#0C4F3B">MODULE</text>
+    <text x="226" y="228" class="nom">Livre</text>
+    <text x="140" y="288" class="texte">Créer, organiser et réviser</text>
+    <text x="140" y="313" class="texte">une ressource d’apprentissage.</text>
+    <rect x="140" y="332" width="185" height="26" rx="13" fill="#E7F0EA"/>
+    <text x="157" y="351" class="pied">Clarifier le savoir-faire</text>
+  </g>
+
+  <g filter="url(#ombre)">
+    <rect x="525" y="145" width="350" height="230" rx="24" fill="#ffffff" stroke="#E7D1A9" stroke-width="2"/>
+    <rect x="525" y="145" width="350" height="14" rx="7" fill="#CDA85F"/>
+    <circle cx="590" cy="220" r="38" fill="#FBF4E7"/>
+    <rect x="570" y="195" width="40" height="51" rx="5" fill="none" stroke="#98743B" stroke-width="4"/>
+    <path d="M578 208 L584 214 L596 201 M578 225 H601" fill="none" stroke="#98743B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="646" y="194" class="sur-titre" fill="#98743B">MODULE</text>
+    <text x="646" y="228" class="nom">Examen</text>
+    <text x="560" y="288" class="texte">Vérifier la compréhension</text>
+    <text x="560" y="313" class="texte">et guider la pratique.</text>
+    <rect x="560" y="332" width="184" height="26" rx="13" fill="#FBF4E7"/>
+    <text x="577" y="351" class="pied">Renforcer les acquis</text>
+  </g>
+
+  <g filter="url(#ombre)">
+    <rect x="945" y="145" width="350" height="230" rx="24" fill="#ffffff" stroke="#CBCDD9" stroke-width="2"/>
+    <rect x="945" y="145" width="350" height="14" rx="7" fill="#555875"/>
+    <circle cx="1010" cy="220" r="38" fill="#EBEBF2"/>
+    <path d="M1010 189 L1034 199 V215 C1034 230 1024 241 1010 248 C996 241 986 230 986 215 V199 Z M999 216 L1007 224 L1023 206" fill="none" stroke="#555875" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1066" y="194" class="sur-titre" fill="#555875">MODULE</text>
+    <text x="1066" y="228" class="nom">Administration</text>
+    <text x="980" y="288" class="texte">Gérer les accès, les crédits</text>
+    <text x="980" y="313" class="texte">et le suivi de la plateforme.</text>
+    <rect x="980" y="332" width="212" height="26" rx="13" fill="#EBEBF2"/>
+    <text x="997" y="351" class="pied">Encadrer l’utilisation</text>
+  </g>
+
+  <path d="M455 260 H515 M875 260 H935" stroke="#B7C0B7" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="485" cy="260" r="8" fill="#4F856F"/>
+  <circle cx="905" cy="260" r="8" fill="#4F856F"/>
+  <text x="700" y="423" text-anchor="middle" class="pied">Un parcours cohérent, de la création à l’apprentissage.</text>
+</svg>

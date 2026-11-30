@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+  <title id="title">Parcours d'apprentissage OraklLearn</title>
+  <desc id="desc">Un parcours visuel, d’un sujet métier à la création, la validation, la diffusion et la pratique adaptative.</desc>
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#35364F" flood-opacity="0.16"/>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#60647B"/>
+    </marker>
+    <style>
+      .title { font: 700 30px Segoe UI, Arial, sans-serif; fill: #35364F; }
+      .subtitle { font: 16px Segoe UI, Arial, sans-serif; fill: #60647B; }
+      .section { font: 700 18px Segoe UI, Arial, sans-serif; fill: #35364F; }
+      .node-title { font: 700 18px Segoe UI, Arial, sans-serif; fill: #35364F; }
+      .node-copy { font: 15px Segoe UI, Arial, sans-serif; fill: #60647B; }
+      .small { font: 14px Segoe UI, Arial, sans-serif; fill: #60647B; }
+      .panel { stroke-width: 2; rx: 20; }
+      .creation { fill: #E7F0EA; stroke: #0C4F3B; }
+      .learning { fill: #E3EEE7; stroke: #4F856F; }
+      .node { fill: #ffffff; stroke: #C7CDC9; stroke-width: 2; rx: 14; filter: url(#shadow); }
+      .accent-blue { fill: #0C4F3B; }
+      .accent-green { fill: #4F856F; }
+      .line { fill: none; stroke: #60647B; stroke-width: 2.5; marker-end: url(#arrow); }
+      .feedback { fill: none; stroke: #4F856F; stroke-width: 2.5; stroke-dasharray: 8 7; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="1400" height="760" fill="#ffffff"/>
+  <text x="700" y="52" text-anchor="middle" class="title">OraklLearn — du sujet à l'apprentissage durable</text>
+  <text x="700" y="82" text-anchor="middle" class="subtitle">Un parcours connecté pour créer, gouverner, distribuer et renforcer les connaissances expertes</text>
+
+  <rect x="48" y="135" width="820" height="450" class="panel creation"/>
+  <text x="78" y="170" class="section">Création et contrôle</text>
+  <text x="78" y="195" class="small">L’IA accélère la création ; les personnes gardent la maîtrise de la qualité et de la validation.</text>
+
+  <rect x="82" y="260" width="160" height="150" class="node"/>
+  <rect x="82" y="260" width="160" height="10" rx="10" class="accent-blue"/>
+  <text x="162" y="302" text-anchor="middle" class="node-title">Sujet</text>
+  <text x="162" y="326" text-anchor="middle" class="node-title">métier</text>
+  <text x="162" y="358" text-anchor="middle" class="node-copy">mots-clés et contexte</text>
+  <text x="162" y="382" text-anchor="middle" class="node-copy">filtres d'audience</text>
+
+  <rect x="286" y="260" width="160" height="150" class="node"/>
+  <rect x="286" y="260" width="160" height="10" rx="10" class="accent-blue"/>
+  <text x="366" y="302" text-anchor="middle" class="node-title">Structure</text>
+  <text x="366" y="326" text-anchor="middle" class="node-title">guidée</text>
+  <text x="366" y="358" text-anchor="middle" class="node-copy">table des matières</text>
+  <text x="366" y="382" text-anchor="middle" class="node-copy">portée et séquence</text>
+
+  <rect x="490" y="260" width="160" height="150" class="node"/>
+  <rect x="490" y="260" width="160" height="10" rx="10" class="accent-blue"/>
+  <text x="570" y="302" text-anchor="middle" class="node-title">Livre généré</text>
+  <text x="570" y="326" text-anchor="middle" class="node-title">par l’IA</text>
+  <text x="570" y="358" text-anchor="middle" class="node-copy">Chapitres et médias</text>
+
+  <rect x="694" y="260" width="140" height="150" class="node"/>
+  <rect x="694" y="260" width="140" height="10" rx="10" class="accent-blue"/>
+  <text x="764" y="302" text-anchor="middle" class="node-title">Examen</text>
+  <text x="764" y="326" text-anchor="middle" class="node-title">révisé</text>
+  <text x="764" y="358" text-anchor="middle" class="node-copy">corriger et affiner</text>
+  <text x="764" y="382" text-anchor="middle" class="node-copy">approuver la version</text>
+
+  <path d="M242 335 L286 335" class="line"/>
+  <path d="M446 335 L490 335" class="line"/>
+  <path d="M650 335 L694 335" class="line"/>
+
+  <rect x="250" y="440" width="460" height="122" fill="#ffffff" stroke="#B7C0B7" stroke-width="2" rx="14"/>
+  <text x="480" y="476" text-anchor="middle" class="node-title">Révisions enregistrées</text>
+  <text x="480" y="500" text-anchor="middle" class="node-title">et décisions traçables</text>
+  <text x="480" y="530" text-anchor="middle" class="node-copy">Examinez les modifications sans perdre</text>
+  <text x="480" y="552" text-anchor="middle" class="node-copy">l’historique ni la responsabilité.</text>
+  <path d="M764 410 L710 440" class="line"/>
+
+  <rect x="914" y="135" width="438" height="450" class="panel learning"/>
+  <text x="944" y="170" class="section">Apprentissage et preuves</text>
+  <text x="944" y="191" class="small">Diffuser les connaissances là où elles sont nécessaires,</text>
+  <text x="944" y="213" class="small">puis les renforcer par la pratique.</text>
+
+  <rect x="956" y="260" width="155" height="150" class="node"/>
+  <rect x="956" y="260" width="155" height="10" rx="10" class="accent-green"/>
+  <text x="1034" y="302" text-anchor="middle" class="node-title">Publier et</text>
+  <text x="1034" y="326" text-anchor="middle" class="node-title">partager</text>
+  <text x="1034" y="358" text-anchor="middle" class="node-copy">lecteur · PDF</text>
+  <text x="1034" y="382" text-anchor="middle" class="node-copy">catalogue</text>
+
+  <rect x="1150" y="260" width="155" height="150" class="node"/>
+  <rect x="1150" y="260" width="155" height="10" rx="10" class="accent-green"/>
+  <text x="1228" y="302" text-anchor="middle" class="node-title">Pratiquer et</text>
+  <text x="1228" y="326" text-anchor="middle" class="node-title">consolider</text>
+  <text x="1228" y="358" text-anchor="middle" class="node-copy">évaluation et étude</text>
+  <text x="1228" y="382" text-anchor="middle" class="node-copy">révision adaptative</text>
+
+  <path d="M834 335 L956 335" class="line"/>
+  <path d="M1111 335 L1150 335" class="line"/>
+
+  <rect x="1008" y="440" width="246" height="100" fill="#ffffff" stroke="#B7C0B7" stroke-width="2" rx="14"/>
+  <text x="1131" y="478" text-anchor="middle" class="node-title">Preuves d'apprentissage</text>
+  <text x="1131" y="506" text-anchor="middle" class="node-copy">forces, lacunes,</text>
+  <text x="1131" y="528" text-anchor="middle" class="node-copy">et résultats</text>
+  <path d="M1228 410 L1175 440" class="line"/>
+
+  <path d="M1131 540 C1120 700 565 700 565 562" class="feedback"/>
+  <text x="845" y="698" text-anchor="middle" class="small">Les preuves d'apprentissage éclairent le prochain cycle d'examen et de révision.</text>
+</svg>

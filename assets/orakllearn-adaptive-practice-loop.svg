@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+  <title id="title">OraklLearn boucle de pratique adaptative</title>
+  <desc id="desc">Une boucle centrée sur l'apprenant : lire le livre approuvé, passer un examen, identifier les points forts et les lacunes, bénéficier d'une séance de révision ciblée et revenir à la matière pertinente pour une mémorisation progressive.</desc>
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#35364F" flood-opacity="0.16"/>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#60647B"/>
+    </marker>
+    <style>
+      .title { font: 700 30px Segoe UI, Arial, sans-serif; fill: #35364F; }
+      .subtitle { font: 16px Segoe UI, Arial, sans-serif; fill: #60647B; }
+      .node-title { font: 700 20px Segoe UI, Arial, sans-serif; fill: #35364F; }
+      .node-copy { font: 15px Segoe UI, Arial, sans-serif; fill: #60647B; }
+      .center-title { font: 700 25px Segoe UI, Arial, sans-serif; fill: #35364F; }
+      .center-copy { font: 16px Segoe UI, Arial, sans-serif; fill: #60647B; }
+      .small { font: 14px Segoe UI, Arial, sans-serif; fill: #60647B; }
+      .node { fill: #ffffff; stroke: #C7CDC9; stroke-width: 2; rx: 16; filter: url(#shadow); }
+      .blue { fill: #E7F0EA; stroke: #0C4F3B; }
+      .orange { fill: #FBF4E7; stroke: #CDA85F; }
+      .purple { fill: #EBEBF2; stroke: #555875; }
+      .green { fill: #E3EEE7; stroke: #4F856F; }
+      .center { fill: #F6F6F2; stroke: #60647B; stroke-width: 2.5; }
+      .loop { fill: none; stroke: #60647B; stroke-width: 2.75; marker-end: url(#arrow); }
+      .outcome { fill: #E3EEE7; stroke: #4F856F; stroke-width: 2; rx: 16; }
+    </style>
+  </defs>
+
+  <rect width="1400" height="760" fill="#ffffff"/>
+  <text x="700" y="52" text-anchor="middle" class="title">OraklLearn — transformez l'évaluation en pratique ciblée</text>
+  <text x="700" y="82" text-anchor="middle" class="subtitle">Chaque séance tient compte des résultats précédents, plutôt que de répéter la même révision pour tout le monde.</text>
+
+  <rect x="175" y="135" width="285" height="150" class="node blue"/>
+  <text x="318" y="189" text-anchor="middle" class="node-title">1. Lisez et explorez</text>
+  <text x="318" y="219" text-anchor="middle" class="node-copy">Parcourez un livre approuvé</text>
+  <text x="318" y="245" text-anchor="middle" class="node-copy">et approfondissez-le si nécessaire.</text>
+
+  <rect x="940" y="135" width="285" height="150" class="node orange"/>
+  <text x="1083" y="189" text-anchor="middle" class="node-title">2. Vérifiez la compréhension</text>
+  <text x="1083" y="219" text-anchor="middle" class="node-copy">Passez un examen</text>
+  <text x="1083" y="245" text-anchor="middle" class="node-copy">lié au livre.</text>
+
+  <rect x="940" y="395" width="285" height="150" class="node purple"/>
+  <text x="1083" y="449" text-anchor="middle" class="node-title">3. Analysez les résultats</text>
+  <text x="1083" y="479" text-anchor="middle" class="node-copy">Repérez les forces, les difficultés</text>
+  <text x="1083" y="505" text-anchor="middle" class="node-copy">et les sujets à revoir.</text>
+
+  <rect x="175" y="395" width="285" height="150" class="node green"/>
+  <text x="318" y="449" text-anchor="middle" class="node-title">4. Réviser avec intention</text>
+  <text x="318" y="479" text-anchor="middle" class="node-copy">Préparez la prochaine séance</text>
+  <text x="318" y="505" text-anchor="middle" class="node-copy">aux besoins de l’apprenant.</text>
+
+  <circle cx="700" cy="340" r="142" class="center"/>
+  <text x="700" y="322" text-anchor="middle" class="center-title">Révision adaptative</text>
+  <text x="700" y="353" text-anchor="middle" class="center-copy">La pratique personnalisée répond</text>
+  <text x="700" y="379" text-anchor="middle" class="center-copy">à ce dont l’apprenant a besoin ensuite.</text>
+
+  <path d="M460 210 C610 112 790 112 940 210" class="loop"/>
+  <path d="M1083 285 C1245 315 1245 365 1083 395" class="loop"/>
+  <path d="M940 470 C790 587 610 587 460 470" class="loop"/>
+  <path d="M318 395 C155 365 155 315 318 285" class="loop"/>
+
+  <rect x="505" y="585" width="390" height="95" class="outcome"/>
+  <text x="700" y="617" text-anchor="middle" class="node-title">Résultat : rétention progressive</text>
+  <text x="700" y="645" text-anchor="middle" class="node-copy">Les connaissances sont renforcées par une</text>
+  <text x="700" y="667" text-anchor="middle" class="node-copy">pratique régulière au fil du temps.</text>
+</svg>

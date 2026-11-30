@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+  <title id="title">OraklLearn Docker Compose carte du réseau</title>
+  <desc id="desc">Le réseau Edge contient l'API Web et l'API Admin. Le réseau d'applications contient ces API et ce catalogue. Le réseau Workers contient trois générateurs et l’indexeur. Seules l'API Web et l'API Admin publient des ports hôtes.</desc>
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#102a43" flood-opacity="0.18"/>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#486581"/>
+    </marker>
+    <style>
+      .title { font: 700 28px Segoe UI, Arial, sans-serif; fill: #102a43; }
+      .network-title { font: 700 21px Segoe UI, Arial, sans-serif; fill: #102a43; }
+      .label { font: 600 18px Segoe UI, Arial, sans-serif; fill: #102a43; }
+      .small { font: 15px Segoe UI, Arial, sans-serif; fill: #486581; }
+      .service { font: 600 17px Segoe UI, Arial, sans-serif; fill: #102a43; }
+      .network { fill: #f5f7fa; stroke: #9fb3c8; stroke-width: 2; rx: 18; }
+      .edge { fill: #e6f6ff; stroke: #2f80ed; }
+      .application { fill: #e8f5e9; stroke: #27ae60; }
+      .workers { fill: #fff4e5; stroke: #f2994a; }
+      .node { fill: white; stroke: #bcccdc; stroke-width: 2; rx: 10; filter: url(#shadow); }
+      .external { fill: #eef2f7; stroke: #829ab1; stroke-width: 2; rx: 10; }
+      .line { stroke: #486581; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+      .dashed { stroke-dasharray: 8 7; }
+    </style>
+  </defs>
+
+  <rect width="1400" height="760" fill="#ffffff"/>
+  <text x="700" y="48" text-anchor="middle" class="title">OraklLearn — Carte du réseau Docker Compose</text>
+  <text x="700" y="78" text-anchor="middle" class="small">Seules l'API Web et l'API Admin sont publiées sur l'hôte</text>
+
+  <rect x="55" y="120" width="430" height="270" class="network edge"/>
+  <text x="80" y="155" class="network-title">réseau périphérique</text>
+  <text x="80" y="181" class="small">Services côté hôte</text>
+
+  <rect x="90" y="220" width="170" height="82" class="node"/>
+  <text x="175" y="253" text-anchor="middle" class="service">API Web</text>
+  <text x="175" y="279" text-anchor="middle" class="small">9500:8080</text>
+
+  <rect x="290" y="220" width="170" height="82" class="node"/>
+  <text x="375" y="253" text-anchor="middle" class="service">Admdans API</text>
+  <text x="375" y="279" text-anchor="middle" class="small">9501:8080</text>
+
+  <rect x="535" y="120" width="430" height="270" class="network application"/>
+  <text x="560" y="155" class="network-title">réseau d'applications</text>
+  <text x="560" y="181" class="small">Communication interne API-catalogue</text>
+
+  <rect x="570" y="220" width="170" height="82" class="node"/>
+  <text x="655" y="253" text-anchor="middle" class="service">API Web</text>
+  <text x="655" y="279" text-anchor="middle" class="small">point de terminaison interne</text>
+
+  <rect x="760" y="220" width="170" height="82" class="node"/>
+  <text x="845" y="253" text-anchor="middle" class="service">API Admin</text>
+  <text x="845" y="279" text-anchor="middle" class="small">point de terminaison interne</text>
+
+  <rect x="665" y="330" width="170" height="82" class="node"/>
+  <text x="750" y="363" text-anchor="middle" class="service">Catalogue</text>
+  <text x="750" y="389" text-anchor="middle" class="small">aucun port hôte</text>
+
+  <rect x="1015" y="120" width="330" height="430" class="network workers"/>
+  <text x="1040" y="155" class="network-title">réseau de travailleurs</text>
+  <text x="1040" y="181" class="small">Aucun port hôte publié</text>
+
+  <rect x="1050" y="215" width="260" height="58" class="node"/>
+  <text x="1180" y="250" text-anchor="middle" class="service">Générateur rapide</text>
+  <rect x="1050" y="295" width="260" height="58" class="node"/>
+  <text x="1180" y="330" text-anchor="middle" class="service">Générateur modéré</text>
+  <rect x="1050" y="375" width="260" height="58" class="node"/>
+  <text x="1180" y="410" text-anchor="middle" class="service">Générateur lent</text>
+  <rect x="1050" y="455" width="260" height="58" class="node"/>
+  <text x="1180" y="490" text-anchor="middle" class="service">Indexeur</text>
+
+  <rect x="310" y="505" width="470" height="110" class="external"/>
+  <text x="545" y="545" text-anchor="middle" class="label">Services de plateforme externes</text>
+  <text x="545" y="575" text-anchor="middle" class="small">Stockage Azure · Service Bus · OpenAI</text>
+
+  <path d="M260 261 L570 261" class="line dashed"/>
+  <path d="M460 261 L760 261" class="line dashed"/>
+  <path d="M655 302 L700 330" class="line"/>
+  <path d="M845 302 L800 330" class="line"/>
+  <path d="M1050 245 C930 500 820 560 780 560" class="line dashed"/>
+  <path d="M1050 325 C930 520 820 575 780 575" class="line dashed"/>
+  <path d="M1050 405 C930 540 820 590 780 590" class="line dashed"/>
+  <path d="M1050 485 C930 560 820 600 780 600" class="line dashed"/>
+
+  <text x="700" y="700" text-anchor="middle" class="small">Les réseaux ne sont pas marqués comme internes pour préserver l'accès sortant Azure/OpenAI requis.</text>
+</svg>

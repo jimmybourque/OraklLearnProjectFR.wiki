@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="540" viewBox="0 0 1400 540" role="img" aria-labelledby="title desc">
+  <title id="title">OraklLearn transforme le savoir-faire en apprentissage</title>
+  <desc id="desc">Illustration d’une équipe qui transforme des connaissances expertes en livre, examen et pratique.</desc>
+  <defs>
+    <linearGradient id="fond" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EFF5EF"/>
+      <stop offset="0.5" stop-color="#F4F2EC"/>
+      <stop offset="1" stop-color="#edfff5"/>
+    </linearGradient>
+    <linearGradient id="ecran" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0C4F3B"/>
+      <stop offset="1" stop-color="#555875"/>
+    </linearGradient>
+    <linearGradient id="carte" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#F9F8F3"/>
+    </linearGradient>
+    <filter id="ombre" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#2F354D" flood-opacity="0.18"/>
+    </filter>
+    <style>
+      .titre { font: 700 43px 'Segoe UI', Arial, sans-serif; fill: #35364F; }
+      .texte { font: 19px 'Segoe UI', Arial, sans-serif; fill: #60647B; }
+      .etiquette { font: 700 15px 'Segoe UI', Arial, sans-serif; fill: #0C4F3B; letter-spacing: 1.2px; }
+      .petit { font: 600 15px 'Segoe UI', Arial, sans-serif; fill: #454A60; }
+      .blanc { font: 700 18px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
+      .nom { font: 700 18px 'Segoe UI', Arial, sans-serif; fill: #35364F; }
+    </style>
+  </defs>
+
+  <rect x="10" y="10" width="1380" height="520" rx="34" fill="url(#fond)"/>
+  <circle cx="1260" cy="70" r="150" fill="#D4E3D8" opacity="0.55"/>
+  <circle cx="1330" cy="440" r="180" fill="#E5F0E7" opacity="0.7"/>
+  <circle cx="585" cy="485" r="105" fill="#EBE8E4" opacity="0.65"/>
+  <path d="M45 407 C250 350 365 515 605 420" fill="none" stroke="#C6DBCD" stroke-width="3" stroke-linecap="round"/>
+
+  <text x="92" y="112" class="etiquette">ORAKLLEARN</text>
+  <text x="92" y="174" class="titre">Transformer le savoir-faire</text>
+  <text x="92" y="224" class="titre">en apprentissage durable</text>
+  <text x="92" y="271" class="texte">Les experts gardent la maîtrise du contenu ;</text>
+  <text x="92" y="299" class="texte">la plateforme aide à créer, réviser et pratiquer.</text>
+
+  <rect x="92" y="345" width="375" height="58" rx="29" fill="#ffffff" filter="url(#ombre)"/>
+  <circle cx="126" cy="374" r="13" fill="#0C4F3B"/>
+  <circle cx="164" cy="374" r="13" fill="#CDA85F"/>
+  <circle cx="202" cy="374" r="13" fill="#4F856F"/>
+  <text x="232" y="380" class="petit">Livre · Examen · Pratique</text>
+
+  <g filter="url(#ombre)">
+    <rect x="721" y="89" width="548" height="336" rx="24" fill="#ffffff"/>
+    <rect x="742" y="112" width="506" height="264" rx="16" fill="url(#ecran)"/>
+    <rect x="766" y="139" width="220" height="211" rx="13" fill="#ffffff" opacity="0.96"/>
+    <rect x="790" y="164" width="74" height="96" rx="8" fill="#E7F0EA" stroke="#9FBEAE" stroke-width="2"/>
+    <path d="M807 181 H847 M807 198 H847 M807 215 H837 M807 235 H842" stroke="#0C4F3B" stroke-width="5" stroke-linecap="round"/>
+    <text x="790" y="294" class="nom">Livre</text>
+    <text x="790" y="319" class="petit">clair et révisable</text>
+
+    <rect x="1010" y="139" width="214" height="96" rx="13" fill="#FBF4E7"/>
+    <circle cx="1043" cy="187" r="19" fill="#CDA85F"/>
+    <path d="M1035 187 L1041 193 L1052 178" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1075" y="184" class="nom">Examen</text>
+    <text x="1075" y="208" class="petit" fill="#8a4d10">vérifier les acquis</text>
+
+    <rect x="1010" y="255" width="214" height="95" rx="13" fill="#E3EEE7"/>
+    <path d="M1042 309 C1060 278 1076 322 1094 291 C1110 264 1126 305 1142 280" fill="none" stroke="#4F856F" stroke-width="6" stroke-linecap="round"/>
+    <text x="1075" y="302" class="nom">Progrès</text>
+    <text x="1075" y="326" class="petit">pratique ciblée</text>
+    <rect x="935" y="426" width="120" height="15" rx="7.5" fill="#60647B" opacity="0.25"/>
+  </g>
+
+  <g transform="translate(590 350)">
+    <ellipse cx="65" cy="115" rx="63" ry="15" fill="#BFD3CC" opacity="0.55"/>
+    <circle cx="57" cy="27" r="28" fill="#f4c7a1"/>
+    <path d="M30 25 C31 -8 82 -10 85 23 C75 12 48 13 30 25" fill="#454A60"/>
+    <path d="M30 66 Q57 47 84 66 L95 116 H18 Z" fill="#0C4F3B"/>
+    <path d="M28 77 L2 102 M86 77 L113 93" stroke="#f4c7a1" stroke-width="12" stroke-linecap="round"/>
+    <rect x="106" y="78" width="45" height="31" rx="6" fill="#ffffff" stroke="#B7C0B7" stroke-width="2" transform="rotate(12 106 78)"/>
+    <path d="M116 91 H140 M116 100 H135" stroke="#555875" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(1240 380)">
+    <ellipse cx="46" cy="82" rx="48" ry="12" fill="#C7DCD0" opacity="0.6"/>
+    <circle cx="42" cy="18" r="22" fill="#c98d69"/>
+    <path d="M21 18 C19 -5 66 -8 65 17 C51 8 34 8 21 18" fill="#555875"/>
+    <path d="M18 50 Q42 35 67 50 L76 82 H10 Z" fill="#4F856F"/>
+    <path d="M20 59 L-4 71 M67 59 L91 49" stroke="#c98d69" stroke-width="10" stroke-linecap="round"/>
+  </g>
+</svg>

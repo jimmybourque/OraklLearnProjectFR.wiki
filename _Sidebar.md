@@ -1,0 +1,41 @@
+# Navigation
+- [[Page principale|Home]]
+- **Présentation**
+  - [[Modules|P.1.-Présentation-des-modules]]
+  - [[Flux|P.2.-Présentation-des-flux]]
+- **Fondation**
+  - [[1.1. Infrastructure|1.1.-Infrastructure]]
+  - [[1.1.1. Architecture logicielle|1.1.1.-Architecture-Logicielle]]
+  - [[1.2. Déploiement Docker Compose|1.2.-Déploiement-Docker-Compose]]
+  - [[1.2. Transactions et processeurs|1.2.-Transactions-et-processeurs]]
+  - [[1.3. Aperçu de GRAD|1.3.-Aperçu-de-GRAD]]
+  - [[1.3.1. Algorithme GRAD|1.3.1.-Algorithme-GRAD]]
+  - [[1.4. Intégrité des données|1.4.-Intégrité-des-données]]
+  - [[1.5. Rétention des fichiers|1.5.-Rétention-des-fichiers]]
+  - [[1.6. Protection injection et sorties LLM|1.6.-Protection-injection-et-sorties-LLM]]
+- **Intégration**
+  - [[2.1. Intégration OpenAI|2.1.-Intégration-OpenAI]]
+- **Flux**
+  - [[3. Générateur de livres|3.-Générateur-de-livres]]
+  - [[4. Générateur de structure|4.-Générateur-de-structure]]
+  - [[5. Affineur de sujet|5.-Affineur-de-sujet]]
+  - [[6. Générateur d’examens|6.-Générateur d’examens]]
+- **Utilisation**
+  - [[7. Guide CLI OraklLearn|7.-Guide-CLI-OraklLearn]]
+  - [[8.1. UX — Générateur de livres|8.1.-UX-‐-Générateur-de-livres]]
+  - [[8.2. UX — Éditeur de livres|8.2.-UX-‐-Éditeur-de-livres]]
+  - [[8.3. UX — Approfondir un livre|8.3.-UX-‐-Approfondir-un-livre]]
+  - [[8.4. UX — Lecteur de livres|8.4.-UX-‐-Lecteur-de-livres]]
+  - [[8.5. UX — Générateur d’examens|8.5.-UX-‐-Générateur-d’examens]]
+  - [[8.6. UX — Éditeur d’examens|8.6.-UX-‐-Éditeur-d'examens]]
+  - [[8.7. UX — Pratique d’examens|8.7.-UX-‐-Pratique-d'examens]]
+  - [[8.8. UX — Recherche dans le catalogue|8.8.-UX-‐-Recherche-dans-le-catalogue]]
+- **Configuration**
+  - [[C.1. Portail utilisateur|C.1.-Configuration-portail-utilisateur]]
+  - [[C.2. Portail administration|C.2.-Configuration-portail-admin]]
+  - [[C.3. Générateur|C.3.-Configuration-du-générateur]]
+  - [[C.4. Indexeur|C.4.-Configuration-de-l'indexeur]]
+  - [[C.5. Catalogue|C.5.-Configuration-du-catalogue]]
+  - [[C.A. Sécurité commune sécurité|C.A.-Configuration-commune-sécurité]]
+- **Surveillance**
+  - [[M.1. Outils Azure|M.1.-Supervision-Azure]]
