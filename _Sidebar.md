@@ -3,6 +3,7 @@
 - **Présentation**
   - [[Modules|P.1.-Présentation-des-modules]]
   - [[Flux|P.2.-Présentation-des-flux]]
+  - [[Les vidéos|P.3.-Videos]]
 - **Fondation**
   - [[1.1. Infrastructure|1.1.-Infrastructure]]
   - [[1.1.1. Architecture logicielle|1.1.1.-Architecture-Logicielle]]
